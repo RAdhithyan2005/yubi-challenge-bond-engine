@@ -6,7 +6,7 @@ Institution & Roll Identifier: Vellore Institute of Technology, Bhopal | 23BCE10
 
 GitHub Repository Link: (https://github.com/RAdhithyan2005/yubi-challenge-bond-engine.git)
 
-Target Commit Hash: [INSERT_EXACT_GIT_COMMIT_SHA]
+Target Commit Hash: fed4c7dca193893dd985d7b6f44f8184b35bd96d
 
 ## 1. Problem Definition
 - Institutional fixed-income platforms require deterministic, sub-millisecond bond valuation that strictly adheres to market day-count conventions, business-day roll rules, and exact accounting identities.
